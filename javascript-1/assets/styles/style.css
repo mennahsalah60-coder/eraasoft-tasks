@@ -1,0 +1,82 @@
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    border: none;
+}
+
+.container{
+    max-width: 1440px;
+    margin-inline: auto;
+}
+
+h1{
+    text-align: center;
+    background-color: black;
+    border-radius: 0px 0px 20px 20px;
+    color: white;
+    height: 10svh;
+    padding-top: 20px;
+}
+
+div{
+    text-align: center;
+    margin-top: 100px;
+    display: flex;
+    gap: 4px;
+}
+
+input,
+span{
+    width: 40%;
+    min-height: 70px;
+    border: 1px solid black;
+    font-size: 20px;
+    padding: 20px;
+    border-radius: 30px;
+}
+
+input:hover{
+    color: black;
+    font-size: 30px;
+    background-color: gainsboro;
+}
+
+button,
+p{
+    width: 5%;
+    font-size: 30px;
+    border-radius: 20px;
+}
+
+p{
+    background-color: rgb(236, 236, 236);
+    padding: 20px 0;
+}
+
+span{
+    background-color: gainsboro;
+    font-size: 30px;
+}
+
+@media screen and (max-width: 450px) {
+    div{
+        display: grid;
+        gap: 10px;
+
+        input{
+            width: 100%;
+        }
+
+        p,
+        span{
+            width: 70%;
+            margin-inline: auto;
+        }
+
+        button{
+            width: 50%;
+            margin-inline: auto;
+        }
+    }
+}
